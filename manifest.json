@@ -28,5 +28,17 @@
   "author": "Comunidad de Ciacco",
   "license": "Apache-2.0",
   "accentColor": "#00FFFF",
+  "service": {
+    "artifacts": [
+      {
+        "url": "https://github.com/dbqp01/ciacco-tidal/releases/download/v0.1.0/ciacco-tidal.exe",
+        "sha256": "384deab24a319b2079c6d3acbf9874ce778062b2dedb860fed07915a39a4339c",
+        "file": "ciacco-tidal.exe"
+      }
+    ],
+    "executable": "ciacco-tidal.exe",
+    "args": [],
+    "startupTimeoutMs": 20000
+  },
   "defaultEnabled": false
 }

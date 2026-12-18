@@ -8,7 +8,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@ciacco/provider-kit": "file:../ciacco-provider-kit"
+    "@ciacco/provider-kit": "github:dbqp01/ciacco-provider-kit#v0.1.0"
   },
   "scripts": {
     "start": "node src/server.mjs",

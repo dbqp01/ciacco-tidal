@@ -1,0 +1,17 @@
+ciacco-tidal
+
+This repository is a separate community sidecar for Ciacco and is licensed
+under Apache-2.0 (see LICENSE). Ciacco's core remains MIT and does not link this
+code.
+
+Protocol and authentication behavior was checked against:
+
+- oskvr37/tiddl 2026 (Apache-2.0), including the device OAuth grant and the
+  playbackinfopostpaywall/BTS manifest flow.
+- music-assistant/server (Apache-2.0), TIDAL streaming manager, for the BTS
+  manifest and DASH fallback behavior.
+
+The default OAuth client identifier/secret pair is the public pair embedded by
+tiddl for the TIDAL device flow. Override it with TIDAL_CLIENT_ID +
+TIDAL_CLIENT_SECRET or TIDDL_AUTH. No TIDAL account token, cookie or media is
+included in this repository.

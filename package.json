@@ -1,0 +1,15 @@
+{
+  "name": "ciacco-tidal-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "check": "node --check src/server.mjs && node --check src/tidal.mjs && node --check src/streams.mjs && node --check src/config.mjs",
+    "test": "node --test"
+  }
+}

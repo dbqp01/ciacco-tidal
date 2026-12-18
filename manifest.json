@@ -1,0 +1,32 @@
+{
+  "id": "tidal",
+  "name": "TIDAL (comunitario)",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "runtime": "http",
+  "endpoint": "http://127.0.0.1:7398",
+  "capabilities": [
+    "health",
+    "home",
+    "search",
+    "stream",
+    "download",
+    "lyrics",
+    "auth"
+  ],
+  "lossless": true,
+  "allowedDomains": [
+    "api.tidal.com",
+    "auth.tidal.com",
+    "resources.tidal.com",
+    "*.tidal.com",
+    "*.tidalcdn.com"
+  ],
+  "allowLocalhost": true,
+  "configSchema": [],
+  "description": "Conector comunitario no oficial de TIDAL con OAuth device, catálogo público y proxy local de audio FLAC/AAC.",
+  "author": "Comunidad de Ciacco",
+  "license": "Apache-2.0",
+  "accentColor": "#00FFFF",
+  "defaultEnabled": false
+}

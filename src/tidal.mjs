@@ -27,7 +27,9 @@ function invalid(message) {
   return new TidalError(400, "invalid_argument", message);
 }
 
-function authRequired(message = "Conecta tu cuenta TIDAL para reproducir.") {
+function authRequired(
+  message = "Conecta una cuenta TIDAL con suscripción activa para reproducir; FLAC requiere un plan lossless.",
+) {
   return new TidalError(401, "auth_required", message);
 }
 
@@ -513,6 +515,7 @@ export class TidalClient {
         libraryImportAvailable: false,
         method: "oauth",
         state: "idle",
+        error: "Conecta una cuenta TIDAL con suscripción activa para reproducir; FLAC requiere un plan HiFi/Plus o equivalente.",
       };
     }
     if (!auth.token && this.pendingAuth) {

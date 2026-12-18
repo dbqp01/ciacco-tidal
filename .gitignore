@@ -1,4 +1,5 @@
 node_modules/
+dist/
 sidecar.json
 auth.json
 config.json

@@ -24,7 +24,7 @@
   ],
   "allowLocalhost": true,
   "configSchema": [],
-  "description": "Conector comunitario no oficial de TIDAL con OAuth device, catálogo público y proxy local de audio FLAC/AAC.",
+  "description": "Conector comunitario no oficial de TIDAL. Catálogo público sin cuenta; para reproducir o descargar exige una cuenta TIDAL con suscripción activa. FLAC requiere un plan con calidad lossless (HiFi/Plus o equivalente según país).",
   "author": "Comunidad de Ciacco",
   "license": "Apache-2.0",
   "accentColor": "#00FFFF",

@@ -15,6 +15,10 @@ un token de aplicación y la reproducción usa el OAuth device del usuario.
 - OAuth device desde la UI de Cuenta de Ciacco, con refresco de token y
   `auth.json` privado en el directorio de datos del plugin.
 - Catálogo público sin cuenta; reproducir/descargar exige conectar TIDAL.
+- **Cuenta y plan:** reproducir/descargar exige una cuenta TIDAL con suscripción
+  activa. La calidad AAC puede estar disponible en planes básicos; FLAC
+  (`LOSSLESS`) requiere un plan con calidad lossless (HiFi/Plus o equivalente
+  según el país). La cuenta no exime de las restricciones regionales de cada pista.
 
 ## Uso
 

@@ -7,6 +7,9 @@
   "engines": {
     "node": ">=20"
   },
+  "dependencies": {
+    "@ciacco/provider-kit": "file:../ciacco-provider-kit"
+  },
   "scripts": {
     "start": "node src/server.mjs",
     "check": "node --check src/server.mjs && node --check src/tidal.mjs && node --check src/streams.mjs && node --check src/config.mjs",
